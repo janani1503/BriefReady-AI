@@ -1,0 +1,17 @@
+BRIEFREADY AI - HOW TO OPEN (WINDOWS)
+
+IMPORTANT: Do not double-click frontend/index.html. It will show a blank page because this is a React app.
+
+1. Extract the ENTIRE ZIP folder first (right-click the ZIP > Extract All).
+2. Install Python 3.10+ and Node.js LTS if they are not already installed:
+   https://www.python.org/downloads/
+   https://nodejs.org/
+3. Open the extracted briefready-ai folder.
+4. Double-click RUN-BRIEFREADY.bat.
+5. On the first run, it installs the required packages. This needs an internet connection and may take a few minutes.
+6. It opens http://localhost:5173 in your browser. Keep both terminal windows open.
+7. Paste a client request and click Analyse request.
+
+If the page does not open immediately, wait until the frontend terminal says Local: http://localhost:5173, then refresh the browser.
+
+The app includes a local analysis mode and does not require an AI API key for the demo. An optional API key can be configured in backend/.env.
